@@ -32,46 +32,6 @@ class OrderForm extends Component
     {
         $this->allMenus = Menu::where('is_active', true)->get();
 
-        // Inisialisasi awal pesanan default Anda
-        // $paketMenu = $this->allMenus->where('has_sambal_options', true)->first();
-        // $regularMenu = $this->allMenus->where('has_sambal_options', false)->first();
-
-        // if ($paketMenu) {
-        //     $this->cart[$paketMenu->id . '-pisah-kol_dan_timun'] = [
-        //         'menu_id' => $paketMenu->id,
-        //         'name' => $paketMenu->name,
-        //         'price' => $paketMenu->price,
-        //         'has_sambal_options' => $paketMenu->has_sambal_options,
-        //         'has_lalapan_options' => $paketMenu->has_lalapan_options,
-        //         'quantity' => 2,
-        //         'sambal_type' => 'pisah',
-        //         'lalapan_type' => 'kol_dan_timun',
-        //     ];
-
-        //     $this->cart[$paketMenu->id . '-campur-kol_saja'] = [
-        //         'menu_id' => $paketMenu->id,
-        //         'name' => $paketMenu->name,
-        //         'price' => $paketMenu->price,
-        //         'has_sambal_options' => $paketMenu->has_sambal_options,
-        //         'has_lalapan_options' => $paketMenu->has_lalapan_options,
-        //         'quantity' => 1,
-        //         'sambal_type' => 'campur',
-        //         'lalapan_type' => 'kol_saja',
-        //     ];
-        // }
-
-        // if ($regularMenu) {
-        //     $this->cart[$regularMenu->id . '-none-none'] = [
-        //         'menu_id' => $regularMenu->id,
-        //         'name' => $regularMenu->name,
-        //         'price' => $regularMenu->price,
-        //         'has_sambal_options' => $regularMenu->has_sambal_options,
-        //         'has_lalapan_options' => $regularMenu->has_lalapan_options,
-        //         'quantity' => 1,
-        //         'sambal_type' => null,
-        //         'lalapan_type' => null,
-        //     ];
-        // }
     }
 
     public function openModal()
